@@ -12,6 +12,7 @@ from torchvision import transforms
 from tqdm import tqdm
 # import dvc
 
+
 def train_one_epoch(model, loader, optimizer, criterion, device):
     """
     Обучает модель в течение одной эпохи.

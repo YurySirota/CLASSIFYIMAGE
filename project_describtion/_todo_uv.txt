@@ -64,4 +64,3 @@ pre-commit run --all-files
 
 ### СОЗДАЕМ ДОКУМЕНТАЦИЮ  PDOC
 pdoc ./classify_image_py/  -o ./docs
-
