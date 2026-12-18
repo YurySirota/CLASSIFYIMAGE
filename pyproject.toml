@@ -1,0 +1,24 @@
+[project]
+name = "classifyimage"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "yurys", email = "yurysirotasof@yandex.ru" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "pathlib>=1.0.1",
+    "pdoc>=16.0.0",
+    "pre-commit>=4.7.0",
+    "torch>=2.16.0",
+    "torchvision>=0.29.2",
+    "tqdm>=4.70.2",
+]
+
+[project.scripts]
+classifyimage = "classifyimage:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
