@@ -5,6 +5,8 @@
       <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/src" />
+      <excludeFolder url="file://$MODULE_DIR$/data" />
+      <excludeFolder url="file://$MODULE_DIR$/torch_model" />
     </content>
     <orderEntry type="jdk" jdkName="C:\CLASSIFYIMAGE\.venv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />

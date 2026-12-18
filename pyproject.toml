@@ -8,6 +8,7 @@ authors = [
 ]
 requires-python = ">=3.15"
 dependencies = [
+    "dvc>=3.67.1",
     "pathlib>=1.0.1",
     "pdoc>=16.0.0",
     "pre-commit>=4.7.0",

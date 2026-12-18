@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 from pathlib import Path
+import dvc
+
 
 import torch
 import torch.nn as nn
@@ -10,7 +12,7 @@ from torchvision import datasets
 from torchvision import models
 from torchvision import transforms
 from tqdm import tqdm
-# import dvc
+
 
 
 def train_one_epoch(model, loader, optimizer, criterion, device):

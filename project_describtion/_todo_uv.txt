@@ -36,6 +36,7 @@ uv add pdoc
 uv add pre-commit
 uv add pathlib
 uv add tqdm
+uv add dvc
 
 ### TRAIN
 uv run classify_image_py/train.py
